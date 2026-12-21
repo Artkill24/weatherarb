@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-21T14:08:22.120339+00:00",
-  "kp_current": 1.0,
+  "timestamp": "2026-12-21T22:21:05.418809+00:00",
+  "kp_current": 0.57,
   "kp_forecast_max_24h": 0,
-  "solar_flux": 1.1625174067830812e-07,
+  "solar_flux": 2.2478386085822422e-07,
   "flare_class": "C",
   "storm_probability": {
     "G1": 0,
