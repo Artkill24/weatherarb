@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-30T21:01:07.010615+00:00",
+  "timestamp": "2026-12-31T04:54:16.798493+00:00",
   "space_weather": {
-    "timestamp": "2026-12-30T21:01:06.783644+00:00",
+    "timestamp": "2026-12-31T04:54:16.573097+00:00",
     "kp_current": 3.0,
     "kp_forecast_max_24h": 0,
-    "solar_flux": 1.0291846592735965e-06,
-    "flare_class": "M",
+    "solar_flux": 6.257811264731572e-07,
+    "flare_class": "C",
     "storm_probability": {
       "G1": 0,
       "G2": 0,
